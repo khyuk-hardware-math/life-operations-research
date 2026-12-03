@@ -1,0 +1,13 @@
+# Life Operations Research (Life-OR)
+> Engineering-grade personal operations research, first-principles logic proof weapons, evidence-based health & decision playbooks, 100 distilled classics, and a 1-click AI Agent Skill for 3x–5x life density.
+
+## Primary Documents
+- [README (English)](https://github.com/khyuk-hardware-math/life-operations-research/blob/main/README.md): Overview, quick start, and FAQ.
+- [README (Korean)](https://github.com/khyuk-hardware-math/life-operations-research/blob/main/README.ko.md): Korean overview.
+- [README (Chinese)](https://github.com/khyuk-hardware-math/life-operations-research/blob/main/README.zh-CN.md): Simplified Chinese overview.
+- [AI Agent Skill Definition](https://github.com/khyuk-hardware-math/life-operations-research/blob/main/SKILL.md): Machine-readable Playbooks A–E for Claude, Codex, Antigravity, and Cursor.
+- [01 Time Pipelining & Personal OR](https://github.com/khyuk-hardware-math/life-operations-research/blob/main/docs/01_time_pipelining_and_or.md): Critical Path Method, async pipelining, batch processing, and GTD.
+- [02 First-Principles Logic Weapons](https://github.com/khyuk-hardware-math/life-operations-research/blob/main/docs/02_first_principles_logic_weapons.md): 10 Pólya/MVP heuristics and 6 proof-by-contradiction & falsification case studies (Galileo, Carnot, Noether, Feynman, Turing, Wald, Semmelweis).
+- [03 Health, Business & Daily Life Playbooks](https://github.com/khyuk-hardware-math/life-operations-research/blob/main/docs/03_evidence_based_health_and_decisions.md): Bayesian medical screening (7.8% PPV natural-frequency math), Bezos Type 1/2 doors, Pre-Mortem, Goldratt TOC, Vickrey auction mechanism design, Blue Eyes Common Knowledge, and git bisect debugging.
+- [04 100 Distilled Classics Corpus](https://github.com/khyuk-hardware-math/life-operations-research/blob/main/docs/04_100_books_corpus.md): 100 canonical books and open-source guides across 10 dimensions.
+- [Self-Test Suite](https://github.com/khyuk-hardware-math/life-operations-research/blob/main/scripts/self_eval.py): Zero-dependency 12-scenario deterministic verification harness.
